@@ -123,6 +123,3 @@ python manage.py test
 
 The checked-in Django settings contain development-only values, including `DEBUG = True` and a fixed secret key. Replace these values and configure allowed hosts through environment variables before deploying the application.
 
-## License
-
-No license has been specified for this repository.
